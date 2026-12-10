@@ -1,0 +1,146 @@
+{
+  "rows_total": 401502,
+  "countries": 243,
+  "ml_rows": 30000,
+  "features": [
+    "population_density",
+    "median_age",
+    "aged_65_older",
+    "gdp_per_capita",
+    "life_expectancy",
+    "human_development_index",
+    "stringency_index",
+    "log_population",
+    "new_deaths",
+    "new_deaths_per_million",
+    "new_tests_per_thousand",
+    "positive_rate",
+    "icu_patients_per_million",
+    "hosp_patients_per_million",
+    "new_vaccinations_smoothed_per_million",
+    "new_cases_lag1",
+    "new_cases_smoothed_lag1",
+    "new_cases_lag7",
+    "new_cases_smoothed_lag7",
+    "new_cases_lag14",
+    "new_cases_smoothed_lag14",
+    "new_cases_smoothed_per_million_lag7",
+    "new_deaths_smoothed_per_million_lag7",
+    "reproduction_rate_lag7",
+    "positive_rate_lag7",
+    "new_tests_per_thousand_lag7",
+    "new_vaccinations_smoothed_per_million_lag7",
+    "icu_patients_per_million_lag7",
+    "hosp_patients_per_million_lag7"
+  ],
+  "best_regression": "Ridge",
+  "regression_metrics": [
+    {
+      "model": "Ridge",
+      "mse": 27219456.098488044,
+      "rmse": 5217.2268590208005,
+      "mae": 605.3106264290391,
+      "r2": 0.9869855345278788,
+      "cv_r2": 0.9398566378655846
+    },
+    {
+      "model": "Random Forest",
+      "mse": 522077562.79991096,
+      "rmse": 22849.01667030577,
+      "mae": 516.4460049245497,
+      "r2": 0.7503785384159074,
+      "cv_r2": 0.8037149440416319
+    },
+    {
+      "model": "HistGradientBoosting",
+      "mse": 904349780.6739181,
+      "rmse": 30072.408960273173,
+      "mae": 771.1625445977043,
+      "r2": 0.5676023447083185,
+      "cv_r2": 0.6216433802449844
+    }
+  ],
+  "best_classification": "Random Forest",
+  "classification_metrics": [
+    {
+      "model": "Random Forest",
+      "accuracy": 0.9976666666666667,
+      "precision": 0.9684684684684685,
+      "recall": 0.9684684684684685,
+      "f1": 0.9684684684684685,
+      "false_negatives": 7,
+      "cv_f1": 0.9391124483034914
+    },
+    {
+      "model": "HistGradientBoosting",
+      "accuracy": 0.9971666666666666,
+      "precision": 0.9723502304147466,
+      "recall": 0.9504504504504504,
+      "f1": 0.9612756264236902,
+      "false_negatives": 11,
+      "cv_f1": 0.9403050159601375
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.9938333333333333,
+      "precision": 0.8838174273858921,
+      "recall": 0.9594594594594594,
+      "f1": 0.9200863930885529,
+      "false_negatives": 9,
+      "cv_f1": 0.8711696498930541
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "new_cases_lag7",
+      "importance": 0.5940659800215559,
+      "std": 0.028660389219807052
+    },
+    {
+      "feature": "new_cases_smoothed_lag7",
+      "importance": 0.14546012909495948,
+      "std": 0.01250479639052952
+    },
+    {
+      "feature": "new_cases_smoothed_lag1",
+      "importance": 0.022670680427766432,
+      "std": 0.0036764652544348316
+    },
+    {
+      "feature": "new_deaths_per_million",
+      "importance": 0.013589502421538025,
+      "std": 0.001178100898589509
+    },
+    {
+      "feature": "new_deaths",
+      "importance": 0.012425389090726102,
+      "std": 0.0009573195053849126
+    },
+    {
+      "feature": "new_cases_lag14",
+      "importance": 0.011388501878705281,
+      "std": 0.0019281012016112394
+    },
+    {
+      "feature": "reproduction_rate_lag7",
+      "importance": 0.005673252479975166,
+      "std": 0.003071853318805029
+    },
+    {
+      "feature": "new_cases_smoothed_per_million_lag7",
+      "importance": 0.003358465951936762,
+      "std": 0.0011386198445666094
+    },
+    {
+      "feature": "new_cases_smoothed_lag14",
+      "importance": 0.00198778585333208,
+      "std": 0.0017851897673189048
+    },
+    {
+      "feature": "positive_rate_lag7",
+      "importance": 0.0018649181442967234,
+      "std": 0.0017458809713750743
+    }
+  ],
+  "plots_dir": "C:\\Users\\Адмін\\OneDrive\\Desktop\\covid_homework\\plots"
+}
